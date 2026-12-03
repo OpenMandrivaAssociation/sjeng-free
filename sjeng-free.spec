@@ -1,5 +1,5 @@
 %define	version	11.2
-%define release	8
+%define release	9
 %define pkgname Sjeng-Free
 
 Summary:	Chess program that plays many variants
