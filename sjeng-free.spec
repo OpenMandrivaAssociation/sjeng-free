@@ -36,8 +36,8 @@ is also capable of playing on internet chess servers.
 
 %prep
 %setup -q -n %{pkgname}-%{version}
-%patch0 -p1 -b .cleanup
-%patch1 -p1 -b .fhs
+%patch 0 -p1 -b .cleanup
+%patch 1 -p1 -b .fhs
 
 FORCE_AUTOCONF_2_5=1 ACLOCAL=aclocal-1.9 AUTOMAKE=automake-1.9 autoreconf --force --install
 
